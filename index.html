@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeStream</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="nav-logo">
+                <i class="fa-solid fa-record-vinyl"></i>
+                <span>VibeStream</span>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i> Search</a></li>
+                    <li><a href="#"><i class="fa-solid fa-book"></i> Your Library</a></li>
+                </ul>
+            </nav>
+
+            <div class="playlists-section">
+                <div class="section-header">
+                    <button class="create-playlist"><i class="fa-solid fa-plus"></i> Create Playlist</button>
+                    <button class="liked-songs"><i class="fa-solid fa-heart"></i> Liked Songs</button>
+                </div>
+                <div class="playlist-scroll">
+                    <ul>
+                        <li>Chill Vibes</li>
+                        <li>Top Hits 2024</li>
+                        <li>Coding Focus</li>
+                        <li>Gym Motivation</li>
+                        <li>Sleep</li>
+                        <li>Indie Mix</li>
+                        <li>Discover Weekly</li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="nav-buttons">
+                    <button><i class="fa-solid fa-chevron-left"></i></button>
+                    <button><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="user-menu">
+                    <button class="upgrade-btn">Explore Premium</button>
+                    <button class="user-profile"><i class="fa-regular fa-user"></i></button>
+                </div>
+            </header>
+
+            <div class="content-scroll">
+                <section class="greeting-section">
+                    <h2>Good afternoon</h2>
+                    <div class="recent-grid">
+                        <div class="recent-card">
+                            <img src="assets/neon-nights.png" alt="Neon Nights">
+                            <span>Neon Nights</span>
+                        </div>
+                        <div class="recent-card">
+                            <img src="assets/midnight-jazz.png" alt="Midnight Jazz">
+                            <span>Midnight Jazz</span>
+                        </div>
+                        <div class="recent-card">
+                            <img src="assets/summer-vibes.png" alt="Summer Vibes">
+                            <span>Summer Vibes</span>
+                        </div>
+                        <div class="recent-card">
+                            <div class="placeholder-img"><i class="fa-solid fa-heart"></i></div>
+                            <span>Liked Songs</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="album-section">
+                    <div class="section-title">
+                        <h2>Made for you</h2>
+                        <a href="#">Show all</a>
+                    </div>
+                    <div class="album-flex-container">
+                        <!-- Card 1 -->
+                        <div class="album-card">
+                            <div class="card-img">
+                                <img src="assets/neon-nights.png" alt="Neon Nights">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <h3>Neon Nights</h3>
+                            <p>Synthwave beats for coding.</p>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="album-card">
+                            <div class="card-img">
+                                <img src="assets/midnight-jazz.png" alt="Midnight Jazz">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <h3>Midnight Jazz</h3>
+                            <p>Smooth jazz to relax to.</p>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="album-card">
+                            <div class="card-img">
+                                <img src="assets/summer-vibes.png" alt="Summer Vibes">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <h3>Summer Vibes</h3>
+                            <p>Best pop hits 2024.</p>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="album-card">
+                            <div class="card-img">
+                                <div class="placeholder-art" style="background: #e91e63;"></div>
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <h3>Daily Mix 1</h3>
+                            <p>Imagine Dragons, Coldplay...</p>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="album-card">
+                            <div class="card-img">
+                                <div class="placeholder-art" style="background: #9c27b0;"></div>
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <h3>Daily Mix 2</h3>
+                            <p>Eminem, Drake, Post Malone...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="track-list-section">
+                    <h2>Popular Tracks</h2>
+                    <div class="track-list">
+                        <div class="track-row header">
+                            <div class="track-num">#</div>
+                            <div class="track-title">Title</div>
+                            <div class="track-album">Album</div>
+                            <div class="track-date">Date Added</div>
+                            <div class="track-time"><i class="fa-regular fa-clock"></i></div>
+                        </div>
+                        <div class="track-row">
+                            <div class="track-num">1</div>
+                            <div class="track-title">
+                                <img src="assets/neon-nights.png" alt="cover">
+                                <div>
+                                    <span class="name">Cyberdream</span>
+                                    <span class="artist">SynthWave</span>
+                                </div>
+                            </div>
+                            <div class="track-album">Neon Nights</div>
+                            <div class="track-date">2 days ago</div>
+                            <div class="track-time">3:45</div>
+                        </div>
+                        <div class="track-row">
+                            <div class="track-num">2</div>
+                            <div class="track-title">
+                                <img src="assets/midnight-jazz.png" alt="cover">
+                                <div>
+                                    <span class="name">Blue Note</span>
+                                    <span class="artist">The Quartet</span>
+                                </div>
+                            </div>
+                            <div class="track-album">Midnight Jazz</div>
+                            <div class="track-date">1 week ago</div>
+                            <div class="track-time">4:20</div>
+                        </div>
+                        <div class="track-row">
+                            <div class="track-num">3</div>
+                            <div class="track-title">
+                                <img src="assets/summer-vibes.png" alt="cover">
+                                <div>
+                                    <span class="name">Ocean Breeze</span>
+                                    <span class="artist">The Beach Kids</span>
+                                </div>
+                            </div>
+                            <div class="track-album">Summer Vibes</div>
+                            <div class="track-date">Yesterday</div>
+                            <div class="track-time">2:55</div>
+                        </div>
+                        <div class="track-row">
+                            <div class="track-num">4</div>
+                            <div class="track-title">
+                                <div class="placeholder-art small" style="background: #2196f3;"></div>
+                                <div>
+                                    <span class="name">Deep Focus</span>
+                                    <span class="artist">BrainFM</span>
+                                </div>
+                            </div>
+                            <div class="track-album">Focus</div>
+                            <div class="track-date">Jan 23, 2026</div>
+                            <div class="track-time">5:12</div>
+                        </div>
+                        <div class="track-row">
+                            <div class="track-num">5</div>
+                            <div class="track-title">
+                                <div class="placeholder-art small" style="background: #ff5722;"></div>
+                                <div>
+                                    <span class="name">Power Workout</span>
+                                    <span class="artist">Gym Rat</span>
+                                </div>
+                            </div>
+                            <div class="track-album">Beast Mode</div>
+                            <div class="track-date">Jan 10, 2026</div>
+                            <div class="track-time">3:30</div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="main-footer">
+                    <hr>
+                    <p>&copy; 2026 Web Player Project</p>
+                </footer>
+            </div>
+        </main>
+
+        <!-- Player Bar -->
+        <div class="player-bar">
+            <div class="now-playing">
+                <img src="assets/neon-nights.png" alt="Now Playing">
+                <div class="track-info">
+                    <h4>Cyberdream</h4>
+                    <p>SynthWave</p>
+                </div>
+                <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+
+            <div class="player-controls">
+                <div class="control-buttons">
+                    <button class="shuffle"><i class="fa-solid fa-shuffle"></i></button>
+                    <button class="prev"><i class="fa-solid fa-backward-step"></i></button>
+                    <button class="play"><i class="fa-solid fa-circle-play"></i></button>
+                    <button class="next"><i class="fa-solid fa-forward-step"></i></button>
+                    <button class="repeat"><i class="fa-solid fa-repeat"></i></button>
+                </div>
+                <div class="playback-bar">
+                    <span>0:00</span>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <span>3:45</span>
+                </div>
+            </div>
+
+            <div class="volume-controls">
+                <button><i class="fa-solid fa-microphone"></i></button>
+                <button><i class="fa-solid fa-list"></i></button>
+                <button><i class="fa-solid fa-computer"></i></button>
+                <div class="volume-slider">
+                    <i class="fa-solid fa-volume-high"></i>
+                    <div class="slider-bar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
